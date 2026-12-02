@@ -4,8 +4,9 @@
 
 <p align="left">
 👨‍💻 Web developer since 2019, building clean and accessible web apps.<br>
-🚀 Currently working on <strong>PSY Quest</strong>, a project focused on mental health and tech.<br>
-🎓 Studied at the University of Haguenau, always learning and pushing forward.<br>
+🏭 Software developer at <strong>Quadra</strong>, working on the Smart Press, a smart concrete press<br>
+🤖 Learning machine learning, AI and automation.<br>
+🎓 Master's student at My Digital School, always learning and pushing forward.<br>
 🌐 Check out my portfolio to learn more about me: <a href="https://nail-akifi.com">nail-akifi.com</a>
 </p>
 
